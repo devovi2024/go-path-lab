@@ -1,0 +1,10 @@
+Go Basics Notes
+
+What is Go?
+Go is a compiled, statically typed programming language created by Google.
+
+Why was Go created?
+- Fast
+- Simple
+- Concurrency support
+- Cloud friendly
